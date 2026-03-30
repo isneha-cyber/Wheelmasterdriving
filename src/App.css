@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+  --color-primary: #ff000f;
+  --color-primary-dark: #00ff00;
+ 
+}
+.body {
+  font-family: 'Marcellus', serif;
+}
+
+/* Width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1; /* light gray */
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #9ca3af; /* medium gray */
+  border-radius: 10px;
+  border: 2px solid #f1f1f1; /* gives padding effect */
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280; /* darker gray */
+}
+
+html {
+  scroll-behavior: smooth;
+}
